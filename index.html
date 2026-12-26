@@ -3,158 +3,271 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Paul Shiau · Application Engineer</title>
-  <meta name="description" content="Paul Shiau — Display driver IC application engineer. Verification, panel circuit design, test automation, and AI workflows." />
+  <title>蕭愷毅 Paul Shiau · Application Engineer</title>
+  <meta name="description" content="蕭愷毅 Paul Shiau — Display driver IC application engineer. Verification, panel circuit design, test automation, and AI workflows." />
+  <meta property="og:title" content="蕭愷毅 Paul Shiau · Application Engineer" />
+  <meta property="og:description" content="Display driver IC verification, panel circuit design, and AI-assisted automation." />
+  <meta property="og:type" content="website" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=46cc15f" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">跳到內容</a>
 
-  <div class="page">
-    <aside class="side">
-      <div class="side-top">
-        <p class="brand">Paul Shiau</p>
-        <button class="lang" id="langBtn" type="button">EN</button>
-        <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-i18n="menu">選單</button>
-      </div>
-      <p class="role" data-i18n="role">Application Engineer</p>
-      <p class="side-sub" data-i18n="roleSub">Driver IC 驗證與測試自動化</p>
-      <nav class="nav" id="nav">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#top">
+        <span class="mark">PS</span>
+        <span class="brand-name">Paul Shiau</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Primary">
         <a href="#about" data-i18n="navAbout">關於</a>
         <a href="#experience" data-i18n="navExp">經歷</a>
         <a href="#projects" data-i18n="navProj">專案</a>
         <a href="#skills" data-i18n="navSkill">技能</a>
         <a href="#contact" data-i18n="navContact">聯絡</a>
       </nav>
-      <ul class="side-contact">
-        <li><a href="mailto:pgeniusgod@gmail.com">pgeniusgod@gmail.com</a></li>
-        <li><a href="tel:+886972917391">+886 972 917 391</a></li>
-        <li data-i18n="loc">新竹市</li>
-      </ul>
-    </aside>
+      <div class="top-actions">
+        <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+        <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-i18n="menu">選單</button>
+      </div>
+    </div>
+  </header>
 
-    <main id="main">
-      <section class="intro" id="about">
-        <h1 data-i18n="hello">Paul Shiau</h1>
-        <p class="lede" data-i18n="lede">顯示驅動 IC 應用工程師。先前在友達做 OLED / Micro-LED 陣列電路，目前在 Samsung 做 driver IC 驗證與客戶支援，並把自動化與 AI 工具用在日常驗證流程。</p>
-        <dl class="facts">
-          <div><dt>FIAA</dt><dd data-i18n="m1">設定時間 1 天 → 5 分鐘</dd></div>
-          <div><dt>DDI</dt><dd data-i18n="m2">配置時間 1 週 → 2 小時</dd></div>
-          <div><dt>Datasheet</dt><dd data-i18n="m3">草稿時間 1 週 → 1 天</dd></div>
-          <div><dt data-i18n="m4k">專利</dt><dd data-i18n="m4">2 項公司核准</dd></div>
-        </dl>
-      </section>
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">新竹 · 目前開放合適的機會</p>
+        <h1>Paul Shiau</h1>
+        <p class="zh-name">蕭愷毅</p>
+        <p class="role" data-i18n="role">Application Engineer｜驗證 · 電路 · AI 自動化</p>
+        <p class="lede" data-i18n="lede">從 OLED / Micro-LED 陣列電路做到量產，再到 Samsung 驅動 IC 驗證與客戶現場支援。日常熟練使用生成式 AI、RAG 與自動化工具，適合需要能快速理解問題、並把 AI 用進實際工作的職位。</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="mailto:pgeniusgod@gmail.com" data-i18n="ctaMail">寫信聯絡</a>
+          <a class="btn" href="#projects" data-i18n="ctaWork">看專案</a>
+        </div>
+        <ul class="hero-meta">
+          <li><a href="mailto:pgeniusgod@gmail.com">pgeniusgod@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/%E6%84%B7%E6%AF%85-%E8%95%AD-37b037291/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li data-i18n="loc">新竹市</li>
+        </ul>
+      </div>
+      <aside class="hero-panel">
+        <p class="panel-kicker" data-i18n="panelKicker">目前方向</p>
+        <p class="panel-title" data-i18n="panelTitle">需要能把 AI 用進實際工作的人</p>
+        <p class="panel-copy" data-i18n="panelCopy">背景是顯示驅動 IC 驗證與面板電路。工作上習慣先把問題拆清楚，再用工具、自動化和 AI 把重複流程縮短。</p>
+      </aside>
+    </section>
 
-      <section id="experience">
-        <h2 data-i18n="expTitle">經歷</h2>
-        <article class="job">
-          <p class="when">2024.05 — <span data-i18n="now">現在</span></p>
-          <h3>Samsung Electronics Taiwan</h3>
-          <p class="sub" data-i18n="job1role">Application Engineer / FAE · 竹北</p>
-          <ul>
-            <li data-i18n="job1a">在 FPGA、COB、ECOF 平台驗證 display driver IC；比對內部與客戶規格差異，執行功能、時序與電性測試。</li>
-            <li data-i18n="job1b">參與 IC 規格定義與驗證規劃，並到客戶端做 bring-up、除錯、規格澄清與驗收。</li>
-            <li data-i18n="job1c">日常以英文與韓國總部及國際客戶協作。</li>
-            <li data-i18n="job1d">把生成式 AI 用在規格解析、測項設計、log 分析與重複驗證工作，並開發內部自動化工具。</li>
-          </ul>
-        </article>
-        <article class="job">
-          <p class="when">2021.08 — 2024.05</p>
-          <h3 data-i18n="job2co">友達光電 AUO</h3>
-          <p class="sub" data-i18n="job2role">Array Circuit Design Engineer</p>
-          <ul>
-            <li data-i18n="job2a">設計 OLED / Micro-LED 面板陣列類比電路（GOA、pixel、compensation）與 panel layout，從提案做到量產。</li>
-            <li data-i18n="job2b">負責 3 個量產品電路；熟悉 GOA / pixel waveform 與電路到面板的物理對應。</li>
-            <li data-i18n="job2c">支援量產與試產線，用 SPICE 與實驗設計排除面板問題；設計實驗光罩做新技術驗證與根因分析。</li>
-          </ul>
-        </article>
-      </section>
+    <section class="metrics wrap" aria-label="Impact">
+      <article>
+        <p class="metric">1 day → 5 min</p>
+        <p data-i18n="m1">FIAA 設定時間</p>
+      </article>
+      <article>
+        <p class="metric">1 week → 2 hr</p>
+        <p data-i18n="m2">DDI 參數配置</p>
+      </article>
+      <article>
+        <p class="metric">1 week → 1 day</p>
+        <p data-i18n="m3">Datasheet 草稿</p>
+      </article>
+      <article>
+        <p class="metric">2 patents</p>
+        <p data-i18n="m4">公司核准專利</p>
+      </article>
+    </section>
 
-      <section id="projects">
+    <section class="section wrap" id="about">
+      <div class="section-head">
+        <p class="kicker">01</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-grid">
+        <p data-i18n="about1">我是顯示驅動 IC 應用工程師，背景是物理與光電。在友達做過 OLED / Micro-LED 陣列類比電路與 layout，從提案、實驗光罩到量產問題排除。目前在 Samsung 做 driver IC 驗證，平台包含 FPGA、COB、ECOF，並支援客戶端 bring-up 與規格對焦。</p>
+        <p data-i18n="about2">工作上習慣把重複流程做成工具：C、VBA、Excel、Python，以及生成式 AI、RAG、MCP。目標是讓設定、查規格、寫初期 code、整理 log 這些事，從用天計算變成用分鐘或小時計算。目前開放合適的機會，希望找到能真正用上這些能力的工作。</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="experience">
+      <div class="section-head">
+        <p class="kicker">02</p>
+        <h2 data-i18n="expTitle">工作經歷</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="when">2024.05 — <span data-i18n="now">現在</span></div>
+          <div>
+            <h3>Samsung Electronics Taiwan</h3>
+            <p class="sub" data-i18n="job1role">Application Engineer / FAE · 竹北</p>
+            <ul>
+              <li data-i18n="job1a">在 FPGA、COB、ECOF 平台驗證 display driver IC；比對內部與客戶規格差異，執行功能、時序與電性測試。</li>
+              <li data-i18n="job1b">參與 IC 規格定義與驗證規劃，並到客戶端做 bring-up、除錯、規格澄清與驗收。</li>
+              <li data-i18n="job1c">日常以英文與韓國總部及國際客戶協作。</li>
+              <li data-i18n="job1d">把生成式 AI 用在規格解析、測項設計、log 分析與重複驗證工作，並開發內部自動化工具。</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2021.08 — 2024.05</div>
+          <div>
+            <h3 data-i18n="job2co">友達光電 AUO</h3>
+            <p class="sub" data-i18n="job2role">Array Circuit Design Engineer · 2 年 10 個月</p>
+            <ul>
+              <li data-i18n="job2a">設計 OLED / Micro-LED 面板陣列類比電路（GOA、pixel、compensation）與 panel layout，從提案做到量產。</li>
+              <li data-i18n="job2b">負責 3 個量產品電路；熟悉 GOA / pixel waveform 與電路到面板的物理對應。</li>
+              <li data-i18n="job2c">支援量產與試產線，用 SPICE 與實驗設計排除面板問題；設計實驗光罩做新技術驗證與根因分析。</li>
+              <li data-i18n="job2d">兩項公司核准專利：7T2C PWM pixel circuit；圓形面板 RC compensation。</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-head">
+        <p class="kicker">03</p>
         <h2 data-i18n="projTitle">專案</h2>
-        <p class="group" data-i18n="gWork">工作自動化</p>
-        <article class="item">
-          <h3 data-i18n="p1t">內部知識 RAG + MCP + Monitor</h3>
-          <p data-i18n="p1d">在公司內網條件下準備可離線部署的 RAG 流程：文件切塊、向量化、索引與查詢。搭配 MCP 伺服器讓內部 AI 能呼叫工具，並用 C# monitor app 看服務狀態。</p>
+      </div>
+
+      <h3 class="group" data-i18n="gWork">工作自動化 · 含 AI</h3>
+      <div class="cards">
+        <article class="card">
+          <p class="tag">RAG · MCP · C#</p>
+          <h4 data-i18n="p1t">內部知識 RAG + MCP + Monitor</h4>
+          <p data-i18n="p1d">可搜尋 4 顆 IC 的內部文件，並協助處理大多數 IC 操作問題。流程包含文件切塊、向量化、索引與查詢；搭配 MCP 伺服器讓內部 AI 能呼叫工具，並用 C# monitor app 看服務狀態。文件留在公司內網。</p>
         </article>
-        <article class="item">
-          <h3 data-i18n="p2t">Timing waveform initial code generator</h3>
-          <p data-i18n="p2d">依 timing waveform 自動產生 initial code，減少手寫暫存器與時序設定的重複勞動。</p>
+        <article class="card">
+          <p class="tag">Timing · Codegen</p>
+          <h4 data-i18n="p2t">Timing waveform initial code generator</h4>
+          <p data-i18n="p2d">依 timing waveform 自動產生 initial code，減少手寫暫存器與時序設定的重複勞動，讓驗證起步從對波形、抄設定，變成先產出可檢查的初稿。</p>
         </article>
-        <article class="item">
-          <h3 data-i18n="p3t">Initial code → short code transfer</h3>
-          <p data-i18n="p3d">把較長的 initial code 轉成現場較好用的 short code，降低人工改寫與漏改風險。</p>
+        <article class="card">
+          <p class="tag">C · Tooling</p>
+          <h4 data-i18n="p3t">Initial code → short code transfer</h4>
+          <p data-i18n="p3d">把較長的 initial code 轉成現場較好用的 short code，做成可執行工具，降低人工改寫與漏改風險。</p>
         </article>
-        <article class="item">
-          <h3 data-i18n="p4t">日常事務自動化 Skills</h3>
-          <p data-i18n="p4d">把規格整理、重複查核、格式轉換、例行回報等瑣事收成可重用的 AI skill。</p>
+        <article class="card">
+          <p class="tag">AI Skills</p>
+          <h4 data-i18n="p4t">日常事務自動化 Skills</h4>
+          <p data-i18n="p4d">把規格整理、重複查核、格式轉換、例行回報等瑣事收成可重用的 AI skill，讓同一套步驟可以反覆執行，而不是每次重講一遍。</p>
         </article>
-        <article class="item">
-          <h3>FIAA Auto-Generator</h3>
+        <article class="card">
+          <p class="tag">C · FIAA</p>
+          <h4>FIAA Auto-Generator</h4>
           <p data-i18n="p5d">從 datasheet 與客戶 FIAA 規則自動枚舉可用暫存器組合，並內建檢查。設定時間從約 1 天降到 5 分鐘。</p>
         </article>
-        <article class="item">
-          <h3>DDI Configuration Tool</h3>
+        <article class="card">
+          <p class="tag">Excel · DDI</p>
+          <h4>DDI Configuration Tool</h4>
           <p data-i18n="p6d">依客戶面板規格計算解析度、OSC、BC table、GOA timing 與 power sequence。配置時間從約 1 週降到 2 小時。</p>
         </article>
-        <article class="item">
-          <h3>Datasheet Automation</h3>
+        <article class="card wide-full">
+          <p class="tag">VBA</p>
+          <h4>Datasheet Automation</h4>
           <p data-i18n="p7d">從標準化 raw data 產生暫存器文件，並自動做格式與邏輯檢查。草稿時間從約 1 週降到 1 天。</p>
         </article>
-        <article class="item">
-          <h3>FPGA Verification Platform <span data-i18n="wip">進行中</span></h3>
-          <p data-i18n="p8d">整合 FPGA、logic analyzer 與 oscilloscope，自動擷取 command / response。目標是把重複 IC 驗證從約 1 個月縮到約 1 週。</p>
-        </article>
+      </div>
 
-        <p class="group" data-i18n="gSide">個人專案</p>
-        <article class="item">
-          <h3 data-i18n="p9t">自架伺服器、網域與官方網站</h3>
-          <p data-i18n="p9d">租用 VPS，以 SSH 部署；用 Cloudflare 管網域與 HTTPS，Caddy 做反向代理與靜態站。</p>
+      <h3 class="group" data-i18n="gSide">個人時間 · 系統與產品</h3>
+      <div class="cards">
+        <article class="card wide">
+          <p class="tag">Infra · Cloudflare · VPS</p>
+          <h4 data-i18n="p9t">自架伺服器、網域與官方網站</h4>
+          <p data-i18n="p9d">租用 VPS，以 SSH 部署；用 Cloudflare 管網域與 HTTPS，Caddy 做反向代理與靜態站。完成官方網站、下載流程、狀態檢查與後續維運。這套能力同樣用在監控與自動化服務上線。</p>
+          <p class="links"><a href="https://autopredict.org" target="_blank" rel="noreferrer">autopredict.org</a></p>
         </article>
-        <article class="item">
-          <h3 data-i18n="p10t">自動交易與監控系統</h3>
-          <p data-i18n="p10d">C# WPF 桌面程式、即時狀態面板、VPS 背景服務、通知與健康檢查。</p>
+        <article class="card wide">
+          <p class="tag">C# · Python · Monitor</p>
+          <h4 data-i18n="p10t">監控與自動化系統</h4>
+          <p data-i18n="p10d">個人時間做過多套監控與自動化工具：C# WPF 桌面程式、即時狀態面板、VPS 上的背景服務、通知與健康檢查。重點放在資料取得、狀態可視化、部署與長時間運行。</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <section id="skills">
+    <section class="section wrap" id="skills">
+      <div class="section-head">
+        <p class="kicker">04</p>
         <h2 data-i18n="skillTitle">技能</h2>
-        <dl class="skills">
-          <div><dt data-i18n="sk1">Driver IC / 驗證</dt><dd>FPGA, COB, ECOF, FIAA, register map, GOA timing, power sequence, BC table, OSC config</dd></div>
-          <div><dt data-i18n="sk2">程式 / 自動化</dt><dd>C, C#, Python, VBA, Excel, RAG, MCP</dd></div>
-          <div><dt data-i18n="sk3">電路 / 顯示</dt><dd>SPICE, Laker, AutoCAD, Clever, Matlab, GOA, pixel / compensation, OLED, Micro-LED</dd></div>
-          <div><dt data-i18n="sk4">測試 / 硬體</dt><dd data-i18n="sk4d">Logic analyzer、oscilloscope、FPGA control、實驗光罩設計</dd></div>
-          <div><dt data-i18n="sk5">系統 / 部署</dt><dd>Linux VPS, SSH, Cloudflare, Caddy, HTTPS</dd></div>
-          <div><dt data-i18n="sk6">語言</dt><dd data-i18n="sk6d">中文（母語）、英文（工作溝通）</dd></div>
-        </dl>
-      </section>
+      </div>
+      <div class="skill-grid">
+        <article>
+          <h3 data-i18n="sk1">Driver IC / 驗證</h3>
+          <p>FPGA, COB, ECOF, FIAA, register map, GOA timing, power sequence, BC table, OSC config, spec delta</p>
+        </article>
+        <article>
+          <h3 data-i18n="sk2">程式 / 自動化</h3>
+          <p>C, C#, Python, VBA, Excel, RAG, MCP, generative AI workflow, Cursor</p>
+        </article>
+        <article>
+          <h3 data-i18n="sk3">電路 / 顯示</h3>
+          <p>SPICE, Laker, AutoCAD, Clever, Matlab, GOA, pixel / compensation, OLED, Micro-LED</p>
+        </article>
+        <article>
+          <h3 data-i18n="sk4">測試 / 硬體</h3>
+          <p data-i18n="sk4d">Logic analyzer、oscilloscope、FPGA control、實驗光罩設計</p>
+        </article>
+        <article>
+          <h3 data-i18n="sk5">系統 / 部署</h3>
+          <p>Linux VPS, SSH, Cloudflare, Caddy, HTTPS, desktop packaging</p>
+        </article>
+        <article>
+          <h3 data-i18n="sk6">語言</h3>
+          <p data-i18n="sk6d">中文（母語）、英文（工作溝通；日常對韓國總部與客戶）</p>
+        </article>
+      </div>
+    </section>
 
-      <section id="more">
-        <h2 data-i18n="patTitle">專利與學歷</h2>
+    <section class="section wrap split" id="more">
+      <div>
+        <div class="section-head">
+          <p class="kicker">05</p>
+          <h2 data-i18n="patTitle">專利</h2>
+        </div>
         <ul class="plain">
           <li data-i18n="pat1">圓形面板 RC compensation，改善顯示均勻度與 Mura</li>
           <li data-i18n="pat2">7T2C PWM pixel circuit，用於 OLED / panel driving</li>
-          <li data-i18n="edu1">國立中興大學 · 光電碩士 · 2018–2021</li>
-          <li data-i18n="edu1d">半導體物理、平面顯示器製程、元件模擬。論文：穿戴式非酵素葡萄糖感測器</li>
-          <li data-i18n="edu2">輔仁大學 · 物理學士</li>
-          <li data-i18n="edu2d">物理、電磁學、光學、近代物理</li>
         </ul>
-      </section>
-
-      <section id="contact">
-        <h2 data-i18n="contactTitle">聯絡</h2>
+      </div>
+      <div>
+        <div class="section-head">
+          <p class="kicker">06</p>
+          <h2 data-i18n="eduTitle">學歷</h2>
+        </div>
         <ul class="plain">
-          <li><a href="mailto:pgeniusgod@gmail.com">pgeniusgod@gmail.com</a></li>
-          <li><a href="tel:+886972917391">+886 972 917 391</a></li>
+          <li>
+            <strong data-i18n="edu1">國立中興大學 · 光電碩士</strong>
+            <span>2018–2021</span>
+            <em data-i18n="edu1d">半導體物理、平面顯示製程、元件模擬。論文：穿戴式非酵素葡萄糖感測器</em>
+          </li>
+          <li>
+            <strong data-i18n="edu2">輔仁大學 · 物理學士</strong>
+            <em data-i18n="edu2d">物理、電磁、光學、近代物理</em>
+          </li>
         </ul>
-      </section>
-    </main>
-  </div>
+      </div>
+    </section>
 
-  <script src="app.js?v=46cc15f"></script>
+    <section class="section wrap contact" id="contact">
+      <div class="section-head">
+        <p class="kicker">07</p>
+        <h2 data-i18n="contactTitle">聯絡</h2>
+      </div>
+      <div class="contact-row">
+        <a class="btn primary" href="mailto:pgeniusgod@gmail.com">pgeniusgod@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/%E6%84%B7%E6%AF%85-%E8%95%AD-37b037291/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>蕭愷毅 Paul Shiau · <span data-i18n="foot">履歷網站</span></p>
+    <p>Hsinchu, Taiwan</p>
+  </footer>
+
+  <script src="app.js?v=4"></script>
 </body>
 </html>
