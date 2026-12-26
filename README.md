@@ -2,6 +2,8 @@
 
 Personal resume website. First version.
 
+Live: https://123atgitt.github.io/resume/
+
 ## Preview
 
 ```bash

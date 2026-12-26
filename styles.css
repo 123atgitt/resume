@@ -180,7 +180,7 @@ h3 { margin: 0 0 6px; }
     flex-direction: column;
   }
   .nav.open { display: flex; }
-  .hero, .about-grid, .timeline li, .cards, .skill-grid, .split, .metrics {
+  .hero, .about-grid, .timeline > li, .cards, .skill-grid, .split, .metrics {
     grid-template-columns: 1fr;
   }
   .hero { padding-top: 40px; }
