@@ -33,6 +33,9 @@ const dict = {
     job2c: "支援量產與試產線，用 SPICE 與實驗設計排除面板問題；設計實驗光罩做新技術驗證與根因分析。",
     job2d: "兩項公司核准專利：7T2C PWM pixel circuit；圓形面板 RC compensation。",
     projTitle: "專案",
+    filterAll: "全部",
+    filterWork: "工作自動化",
+    filterSide: "個人系統",
     gWork: "工作自動化 · 含 AI",
     p1t: "內部知識 RAG + MCP + Monitor",
     p1d: "可搜尋 4 顆 IC 的內部文件，並協助處理大多數 IC 操作問題。流程包含文件切塊、向量化、索引與查詢；搭配 MCP 伺服器讓內部 AI 能呼叫工具，並用 C# monitor app 看服務狀態。文件留在公司內網。",
@@ -47,7 +50,7 @@ const dict = {
     p7d: "從標準化 raw data 產生暫存器文件，並自動做格式與邏輯檢查。草稿時間從約 1 週降到 1 天。",
     gSide: "個人時間 · 系統與產品",
     p9t: "自架伺服器、網域與官方網站",
-    p9d: "租用 VPS，以 SSH 部署；用 Cloudflare 管網域與 HTTPS，Caddy 做反向代理與靜態站。完成官方網站、下載流程、狀態檢查與後續維運。這套能力同樣用在監控與自動化服務上線。",
+    p9d: "租用 VPS，以 SSH 部署；用 Cloudflare 管網域與 HTTPS，Caddy 做反向代理與靜態站。做過官方網站、狀態檢查與後續維運。這套能力同樣用在監控與自動化服務上線。",
     p10t: "監控與自動化系統",
     p10d: "個人時間做過多套監控與自動化工具：C# WPF 桌面程式、即時狀態面板、VPS 上的背景服務、通知與健康檢查。重點放在資料取得、狀態可視化、部署與長時間運行。",
     skillTitle: "技能",
@@ -55,10 +58,10 @@ const dict = {
     sk2: "程式 / 自動化",
     sk3: "電路 / 顯示",
     sk4: "測試 / 硬體",
-    sk4d: "Logic analyzer、oscilloscope、FPGA control、實驗光罩設計",
+    sk4d: ["Logic analyzer", "oscilloscope", "FPGA control", "實驗光罩設計"],
     sk5: "系統 / 部署",
     sk6: "語言",
-    sk6d: "中文（母語）、英文（工作溝通；日常對韓國總部與客戶）",
+    sk6d: ["中文（母語）", "英文（工作溝通）"],
     patTitle: "專利",
     pat1: "圓形面板 RC compensation，改善顯示均勻度與 Mura",
     pat2: "7T2C PWM pixel circuit，用於 OLED / panel driving",
@@ -68,6 +71,7 @@ const dict = {
     edu2: "輔仁大學 · 物理學士",
     edu2d: "物理、電磁、光學、近代物理",
     contactTitle: "聯絡",
+    toTop: "回到頂部",
     foot: "履歷網站",
   },
   en: {
@@ -104,6 +108,9 @@ const dict = {
     job2c: "Supported volume and pilot lines; resolved panel issues with SPICE and designed experiments; designed experimental photomasks for new technology and root cause.",
     job2d: "Two company-approved patents: 7T2C PWM pixel circuit; circular panel RC compensation.",
     projTitle: "Projects",
+    filterAll: "All",
+    filterWork: "Work automation",
+    filterSide: "Personal systems",
     gWork: "Work automation · including AI",
     p1t: "Internal RAG + MCP + monitor",
     p1d: "Searches internal documents for 4 ICs and can help with most IC operation questions. The flow covers chunking, embeddings, indexing, and query, with an MCP server so internal AI can call tools, plus a C# monitor app for service status. Documents stay on the company network.",
@@ -118,7 +125,7 @@ const dict = {
     p7d: "Generates register documentation from standardized raw data, with format and logic checks. Draft time dropped from about 1 week to 1 day.",
     gSide: "Personal time · systems and product",
     p9t: "Self-hosted server, domain, and official site",
-    p9d: "Rented a VPS and deployed over SSH; used Cloudflare for domain and HTTPS, and Caddy as reverse proxy / static host. Shipped the official site, download flow, health checks, and later operations. The same stack supports monitoring and automation services.",
+    p9d: "Rented a VPS and deployed over SSH; used Cloudflare for domain and HTTPS, and Caddy as reverse proxy / static host. Built the official site, health checks, and later operations. The same stack supports monitoring and automation services.",
     p10t: "Monitoring and automation systems",
     p10d: "Built several personal monitoring and automation tools: C# WPF desktop apps, live status panels, VPS background services, notifications, and health checks. The emphasis is data intake, visibility, deployment, and long-running operation.",
     skillTitle: "Skills",
@@ -126,10 +133,10 @@ const dict = {
     sk2: "Programming / automation",
     sk3: "Circuits / display",
     sk4: "Test / hardware",
-    sk4d: "Logic analyzer, oscilloscope, FPGA control, experimental photomask design",
+    sk4d: ["Logic analyzer", "oscilloscope", "FPGA control", "experimental photomask"],
     sk5: "Systems / deploy",
     sk6: "Languages",
-    sk6d: "Mandarin (native), English (professional working proficiency with Korea HQ and customers)",
+    sk6d: ["Mandarin (native)", "English (working)"],
     patTitle: "Patents",
     pat1: "Circular panel RC compensation for display uniformity and Mura",
     pat2: "7T2C PWM pixel circuit for OLED / panel driving",
@@ -139,6 +146,7 @@ const dict = {
     edu2: "Fu Jen Catholic University · B.S. Physics",
     edu2d: "Physics, electromagnetism, optics, modern physics",
     contactTitle: "Contact",
+    toTop: "Back to top",
     foot: "Resume site",
   },
 };
@@ -146,15 +154,27 @@ const dict = {
 const langBtn = document.getElementById("langBtn");
 const menuBtn = document.getElementById("menuBtn");
 const nav = document.getElementById("nav");
+const toTop = document.getElementById("toTop");
 
 function apply(lang) {
   const pack = dict[lang];
   document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    if (pack[key]) el.textContent = pack[key];
+    if (typeof pack[key] === "string") el.textContent = pack[key];
+  });
+  document.querySelectorAll("[data-i18n-chips]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-chips");
+    const items = pack[key];
+    if (!Array.isArray(items)) return;
+    el.replaceChildren(...items.map((item) => {
+      const li = document.createElement("li");
+      li.textContent = item;
+      return li;
+    }));
   });
   langBtn.textContent = lang === "zh" ? "EN" : "中文";
+  toTop.setAttribute("aria-label", pack.toTop);
   localStorage.setItem("resume-lang", lang);
 }
 
@@ -177,3 +197,72 @@ nav.querySelectorAll("a").forEach((link) => {
     menuBtn.setAttribute("aria-expanded", "false");
   });
 });
+
+const progress = document.getElementById("progress");
+const sections = ["about", "experience", "projects", "skills", "contact"]
+  .map((id) => document.getElementById(id))
+  .filter(Boolean);
+
+function updateProgress() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const ratio = max > 0 ? window.scrollY / max : 0;
+  progress.style.transform = `scaleX(${Math.min(1, Math.max(0, ratio))})`;
+  toTop.classList.toggle("show", window.scrollY > 420);
+}
+
+function updateActiveNav() {
+  const mark = window.scrollY + 120;
+  let current = "";
+  sections.forEach((section) => {
+    if (section.offsetTop <= mark) current = section.id;
+  });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) {
+    current = "contact";
+  }
+  nav.querySelectorAll("a").forEach((link) => {
+    link.classList.toggle("active", link.getAttribute("href") === `#${current}`);
+  });
+}
+
+window.addEventListener("scroll", () => {
+  updateProgress();
+  updateActiveNav();
+}, { passive: true });
+
+updateProgress();
+updateActiveNav();
+
+toTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+});
+
+const filters = document.querySelectorAll(".filter");
+function applyFilter(name) {
+  filters.forEach((btn) => btn.classList.toggle("active", btn.dataset.filter === name));
+  document.querySelectorAll("#projects [data-group]").forEach((el) => {
+    el.classList.toggle("is-hidden", name !== "all" && el.dataset.group !== name);
+  });
+}
+filters.forEach((btn) => {
+  btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
+});
+
+document.querySelectorAll(".metric-card").forEach((link) => {
+  link.addEventListener("click", () => applyFilter("all"));
+});
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const revealItems = document.querySelectorAll(".section, .metric-card, .card, .skill-grid article");
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach((el) => {
+    el.classList.add("reveal");
+    observer.observe(el);
+  });
+}
