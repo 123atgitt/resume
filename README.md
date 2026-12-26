@@ -1,6 +1,6 @@
 # Paul Shiau resume site
 
-Personal resume website. First version.
+Personal resume website. White background, black text, bilingual.
 
 Live: https://123atgitt.github.io/resume/
 
